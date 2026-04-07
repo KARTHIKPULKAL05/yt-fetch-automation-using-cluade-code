@@ -1,0 +1,16 @@
+{
+  "name": "cc-dashboard",
+  "version": "1.0.0",
+  "description": "Local terminal GUI dashboard for Claude Code + Ollama",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.1",
+    "node-pty": "^1.1.0",
+    "ws": "^8.17.1"
+  }
+}

@@ -1,0 +1,3 @@
+# Ignore environment and temporary files
+.env
+.tmp/

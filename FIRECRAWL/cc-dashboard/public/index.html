@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CC Dashboard</title>
+  <!-- Xterm.js CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/xterm@5.5.0/css/xterm.css" />
+  <style>
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: #0d0d0f;
+      font-family: sans-serif;
+      overflow: hidden;
+    }
+    #top-bar {
+      background: #111114;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 1rem;
+    }
+    #title { font-size: 1.2rem; }
+    #status {
+      display: flex;
+      align-items: center;
+      font-size: 0.9rem;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      margin-right: 0.5rem;
+      animation: pulse 2s infinite;
+    }
+    .connected { background: #00ff00; }
+    .disconnected { background: #ff0000; animation: none; }
+    @keyframes pulse {
+      0% { opacity: 0.6; }
+      50% { opacity: 1; }
+      100% { opacity: 0.6; }
+    }
+    #terminal {
+      height: calc(100% - 40px); /* subtract top bar height */
+    }
+    /* Overlay when disconnected */
+    #overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.85);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.2rem;
+      visibility: hidden;
+    }
+    #overlay button {
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      background: #111114;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+    /* Fade‑in animation */
+    body { animation: fadeIn 0.8s ease-in-out; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  </style>
+  <!-- Xterm.js and Fit Addon -->
+  <script src="https://cdn.jsdelivr.net/npm/xterm@5.5.0/lib/xterm.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/xterm-addon-fit@0.7.0/lib/xterm-addon-fit.js"></script>
+  <script src="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap"></script>
+</head>
+<body>
+  <div id="top-bar">
+    <div id="title">CC Dashboard</div>
+    <div id="status"><div id="dot" class="dot connected"></div><span id="conn-label">Connected</span></div>
+  </div>
+  <div id="terminal"></div>
+  <div id="overlay">
+    <div>Session ended — restart the server to reconnect</div>
+    <button onclick="location.reload()">Reload</button>
+  </div>
+
+  <script>
+    const term = new Terminal({
+      cursorBlink: true,
+      theme: { background: '#111114', foreground: '#ffffff' },
+      fontFamily: 'JetBrains Mono, monospace',
+      fontSize: 14,
+    });
+    const fitAddon = new FitAddon.FitAddon();
+    term.loadAddon(fitAddon);
+    term.open(document.getElementById('terminal'));
+
+    const ws = new WebSocket(`ws://${location.host}`);
+    const dot = document.getElementById('dot');
+    const label = document.getElementById('conn-label');
+    const overlay = document.getElementById('overlay');
+
+    ws.binaryType = 'arraybuffer';
+
+    ws.onopen = () => {
+      dot.className = 'dot connected';
+      label.textContent = 'Connected';
+      overlay.style.visibility = 'hidden';
+      // Send initial size
+      const size = term.proposeGeometry();
+      ws.send(JSON.stringify({ type: 'resize', cols: size.cols, rows: size.rows }));
+      fitAddon.fit();
+    };
+
+    ws.onmessage = (event) => {
+      let msg;
+      try { msg = JSON.parse(event.data); } catch { return; }
+      if (msg.type === 'output') {
+        term.write(msg.data);
+      } else if (msg.type === 'exit') {
+        term.write('\r\n\r\n--- PTY exited ---\r\n');
+        ws.close();
+      }
+    };
+
+    ws.onclose = () => {
+      dot.className = 'dot disconnected';
+      label.textContent = 'Disconnected';
+      overlay.style.visibility = 'visible';
+    };
+
+    term.onData((data) => {
+      ws.send(JSON.stringify({ type: 'input', data }));
+    });
+
+    window.addEventListener('resize', () => {
+      fitAddon.fit();
+      const size = term.proposeGeometry();
+      ws.send(JSON.stringify({ type: 'resize', cols: size.cols, rows: size.rows }));
+    });
+  </script>
+</body>
+</html>
