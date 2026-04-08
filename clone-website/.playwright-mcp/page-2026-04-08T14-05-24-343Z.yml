@@ -1,0 +1,1330 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation "Global" [ref=e4]:
+      - list [ref=e6]:
+        - listitem [ref=e7]:
+          - link "Apple" [ref=e8] [cursor=pointer]:
+            - /url: https://www.apple.com/in/
+            - generic:
+              - img
+            - generic: Apple
+        - listitem [ref=e9]:
+          - generic [ref=e11]:
+            - list [ref=e13]:
+              - listitem [ref=e14]:
+                - link "Store" [ref=e15] [cursor=pointer]:
+                  - /url: /in/store
+                  - generic [ref=e16]:
+                    - generic:
+                      - img
+                    - generic: Store
+              - listitem:
+                - button "Store menu":
+                  - generic:
+                    - img
+            - list [ref=e18]:
+              - listitem [ref=e19]:
+                - link "Mac" [ref=e20] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/mac/
+                  - generic [ref=e21]:
+                    - generic:
+                      - img
+                    - generic: Mac
+              - listitem:
+                - button "Mac menu":
+                  - generic:
+                    - img
+            - list [ref=e23]:
+              - listitem [ref=e24]:
+                - link "iPad" [ref=e25] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/ipad/
+                  - generic [ref=e26]:
+                    - generic:
+                      - img
+                    - generic: iPad
+              - listitem:
+                - button "iPad menu":
+                  - generic:
+                    - img
+            - list [ref=e28]:
+              - listitem [ref=e29]:
+                - link "iPhone" [ref=e30] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/iphone/
+                  - generic [ref=e31]:
+                    - generic:
+                      - img
+                    - generic: iPhone
+              - listitem:
+                - button "iPhone menu":
+                  - generic:
+                    - img
+            - list [ref=e33]:
+              - listitem [ref=e34]:
+                - link "Watch" [ref=e35] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/watch/
+                  - generic [ref=e36]:
+                    - generic:
+                      - img
+                    - generic: Watch
+              - listitem:
+                - button "Watch menu":
+                  - generic:
+                    - img
+            - list [ref=e38]:
+              - listitem [ref=e39]:
+                - link "AirPods" [ref=e40] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/airpods/
+                  - generic [ref=e41]:
+                    - generic:
+                      - img
+                    - generic: AirPods
+              - listitem:
+                - button "AirPods menu":
+                  - generic:
+                    - img
+            - list [ref=e43]:
+              - listitem [ref=e44]:
+                - link "TV and Home" [ref=e45] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/tv-home/
+                  - generic [ref=e46]:
+                    - generic:
+                      - img
+                    - generic: TV & Home
+              - listitem:
+                - button "TV and Home menu":
+                  - generic:
+                    - img
+            - list [ref=e48]:
+              - listitem [ref=e49]:
+                - link "Entertainment" [ref=e50] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/services/
+                  - generic [ref=e51]:
+                    - generic:
+                      - img
+                    - generic: Entertainment
+              - listitem:
+                - button "Entertainment menu":
+                  - generic:
+                    - img
+            - list [ref=e53]:
+              - listitem [ref=e54]:
+                - link "Accessories" [ref=e55] [cursor=pointer]:
+                  - /url: /in/shop/accessories/all
+                  - generic [ref=e56]:
+                    - generic:
+                      - img
+                    - generic: Accessories
+              - listitem:
+                - button "Accessories menu":
+                  - generic:
+                    - img
+            - list [ref=e58]:
+              - listitem [ref=e59]:
+                - link "Support" [ref=e60] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/support/
+                  - generic [ref=e61]:
+                    - generic:
+                      - img
+                    - generic: Support
+              - listitem:
+                - button "Support menu":
+                  - generic:
+                    - img
+        - listitem [ref=e62]:
+          - button "Search apple.com" [ref=e63] [cursor=pointer]:
+            - generic:
+              - img
+        - listitem [ref=e64]:
+          - button "Shopping Bag" [ref=e66] [cursor=pointer]:
+            - generic:
+              - img
+    - main [ref=e68]:
+      - generic [ref=e69]:
+        - link "Ask a Specialist (opens in new window) " [ref=e71] [cursor=pointer]
+        - text: 
+      - generic: 
+      - generic [ref=e73]:
+        - heading "Store" [level=1] [ref=e75]
+        - generic [ref=e76]:
+          - generic [ref=e78]: The best way to buy the products you love.
+          - generic [ref=e79]:
+            - link "Connect with a Specialist (opens in new window) " [ref=e84] [cursor=pointer]:
+              - /url: "#"
+              - text: Connect with a Specialist
+              - generic [ref=e85]: (opens in new window)
+              - text: 
+            - link "Find an Apple Store (opens in a new window) " [ref=e89] [cursor=pointer]:
+              - /url: https://www.apple.com/in/retail
+              - text: Find an Apple Store
+              - generic [ref=e90]: (opens in a new window)
+              - text: 
+      - generic [ref=e94]:
+        - list "Product" [ref=e97]:
+          - listitem [ref=e98]:
+            - link "Mac" [ref=e105] [cursor=pointer]:
+              - /url: /in/shop/buy-mac
+          - listitem [ref=e106]:
+            - link "iPhone" [ref=e113] [cursor=pointer]:
+              - /url: /in/shop/buy-iphone
+          - listitem [ref=e114]:
+            - link "iPad" [ref=e121] [cursor=pointer]:
+              - /url: /in/shop/buy-ipad
+          - listitem [ref=e122]:
+            - link "Apple Watch" [ref=e129] [cursor=pointer]:
+              - /url: /in/shop/buy-watch
+          - listitem [ref=e130]:
+            - link "AirPods" [ref=e137] [cursor=pointer]:
+              - /url: https://www.apple.com/in/airpods
+          - listitem [ref=e138]:
+            - link "AirTag" [ref=e145] [cursor=pointer]:
+              - /url: /in/shop/accessories/all/airtag
+          - listitem [ref=e146]:
+            - link "Apple TV 4K" [ref=e153] [cursor=pointer]:
+              - /url: https://www.apple.com/in/apple-tv-4k
+          - listitem [ref=e154]:
+            - link "HomePod" [ref=e161] [cursor=pointer]:
+              - /url: /in/shop/homepod
+          - listitem [ref=e162]:
+            - link "Accessories" [ref=e169] [cursor=pointer]:
+              - /url: /in/shop/accessories/all
+        - generic:
+          - button "Previous - Product" [disabled]:
+            - generic:
+              - img
+            - generic: Previous - Product
+          - button "Next - Product" [ref=e170] [cursor=pointer]:
+            - img [ref=e172]
+            - generic [ref=e174]: Next - Product
+      - generic [ref=e177]:
+        - generic [ref=e178]:
+          - heading "The latest." [level=2] [ref=e179]
+          - text: Take a look at what’s new right now.
+        - generic [ref=e180]:
+          - list [ref=e183]:
+            - listitem [ref=e184]:
+              - generic [ref=e188] [cursor=pointer]:
+                - img "iPhone 17 Pro, back exterior, cosmic orange colour, Pro Fusion camera system at top, 3 lenses, flash, microphone and LIDAR" [ref=e190]
+                - generic [ref=e191]:
+                  - link "iPhone 17 Pro" [ref=e193]:
+                    - /url: https://www.apple.com/in/shop/buy-iphone/iphone-17-pro
+                  - generic [ref=e194]:
+                    - generic [ref=e195]: All out Pro.
+                    - generic [ref=e196]:
+                      - text: From ₹134900.00
+                      - superscript [ref=e198]:
+                        - generic [ref=e199]: Footnote
+                        - text: ±
+            - listitem [ref=e200]:
+              - generic [ref=e206] [cursor=pointer]:
+                - heading "NEW" [level=3] [ref=e207]
+                - link "MacBook Neo" [ref=e209]:
+                  - /url: /in/shop/buy-mac/macbook-neo
+                - generic [ref=e210]:
+                  - generic [ref=e211]: The magic of Mac at a surprising price.
+                  - generic [ref=e212]:
+                    - text: From ₹69900.00
+                    - superscript [ref=e214]:
+                      - generic [ref=e215]: Footnote
+                      - text: ±
+            - listitem [ref=e216]:
+              - generic [ref=e220] [cursor=pointer]:
+                - img "Phone 17e, back and front exterior overlapping, soft pink colour, black colour, Super Retina display, 48MP Fusion camera, rounded corners" [ref=e222]
+                - generic [ref=e223]:
+                  - heading "NEW" [level=3] [ref=e224]
+                  - link "iPhone 17e" [ref=e226]:
+                    - /url: https://www.apple.com/in/shop/buy-iphone/iphone-17e
+                  - generic [ref=e227]:
+                    - generic [ref=e228]: Feature stacked. Value packed.
+                    - generic [ref=e229]:
+                      - text: From ₹64900.00
+                      - superscript [ref=e231]:
+                        - generic [ref=e232]: Footnote
+                        - text: ±
+            - listitem [ref=e233]:
+              - generic [ref=e239] [cursor=pointer]:
+                - heading "NEW" [level=3] [ref=e240]
+                - link "AirPods Max 2" [ref=e242]:
+                  - /url: /in/shop/buy-airpods/airpods-max-2
+                - generic [ref=e243]:
+                  - generic [ref=e244]:
+                    - text: New intelligent features.
+                    - text: More immersive listening.
+                  - generic [ref=e245]:
+                    - text: ₹67900.00
+                    - superscript [ref=e247]:
+                      - generic [ref=e248]: Footnote
+                      - text: ±
+            - listitem [ref=e249]:
+              - generic [ref=e255] [cursor=pointer]:
+                - heading "NEW" [level=3] [ref=e256]
+                - link "MacBook Pro" [ref=e258]:
+                  - /url: /in/shop/buy-mac/macbook-pro
+                - generic [ref=e259]:
+                  - generic [ref=e260]: Now with M5, M5 Pro and M5 Max.
+                  - generic [ref=e261]:
+                    - text: From ₹189900.00
+                    - superscript [ref=e263]:
+                      - generic [ref=e264]: Footnote
+                      - text: ±
+            - listitem [ref=e265]:
+              - generic [ref=e271] [cursor=pointer]:
+                - heading "NEW" [level=3] [ref=e272]
+                - link "MacBook Air" [ref=e274]:
+                  - /url: /in/shop/buy-mac/macbook-air/macbook-air-with-m5-chip
+                - generic [ref=e275]:
+                  - generic [ref=e276]: Now supercharged by M5.
+                  - generic [ref=e277]:
+                    - text: From ₹119900.00
+                    - superscript [ref=e279]:
+                      - generic [ref=e280]: Footnote
+                      - text: ±
+            - listitem [ref=e281]:
+              - generic [ref=e287] [cursor=pointer]:
+                - heading "NEW" [level=3] [ref=e288]
+                - link "iPad Air" [ref=e290]:
+                  - /url: /in/shop/buy-ipad/ipad-air
+                - generic [ref=e291]:
+                  - generic [ref=e292]: Now supercharged by M4.
+                  - generic [ref=e293]:
+                    - text: From ₹64900.00
+                    - superscript [ref=e295]:
+                      - generic [ref=e296]: Footnote
+                      - text: ±
+            - listitem [ref=e297]:
+              - generic [ref=e303] [cursor=pointer]:
+                - link "Apple Watch Series 11" [ref=e305]:
+                  - /url: /in/shop/buy-watch/apple-watch
+                - generic [ref=e306]:
+                  - generic [ref=e307]: The ultimate way to watch your health.
+                  - generic [ref=e308]:
+                    - text: From ₹46900.00
+                    - superscript [ref=e310]:
+                      - generic [ref=e311]: Footnote
+                      - text: ±
+            - listitem [ref=e312]:
+              - generic [ref=e318] [cursor=pointer]:
+                - link "iPhone 17" [ref=e320]:
+                  - /url: https://www.apple.com/in/shop/buy-iphone/iphone-17
+                - generic [ref=e321]:
+                  - generic [ref=e322]: Magichromatic.
+                  - generic [ref=e323]:
+                    - text: From ₹82900.00
+                    - superscript [ref=e325]:
+                      - generic [ref=e326]: Footnote
+                      - text: ±
+            - listitem [ref=e327]:
+              - generic [ref=e333] [cursor=pointer]:
+                - link "iPhone Air" [ref=e335]:
+                  - /url: https://www.apple.com/in/shop/buy-iphone/iphone-air
+                - generic [ref=e336]:
+                  - generic [ref=e337]: The thinnest iPhone ever.
+                  - generic [ref=e338]:
+                    - text: From ₹119900.00
+                    - superscript [ref=e340]:
+                      - generic [ref=e341]: Footnote
+                      - text: ±
+            - listitem [ref=e342]:
+              - generic [ref=e348] [cursor=pointer]:
+                - heading "NEW" [level=3] [ref=e349]
+                - link "Studio Display" [ref=e351]:
+                  - /url: /in/shop/buy-mac/studio-display
+                - generic [ref=e352]:
+                  - generic [ref=e353]: A sight to be bold.
+                  - generic [ref=e354]:
+                    - text: From ₹189900.00
+                    - superscript [ref=e356]:
+                      - generic [ref=e357]: Footnote
+                      - text: ±
+            - listitem [ref=e358]:
+              - generic [ref=e364] [cursor=pointer]:
+                - heading "NEW" [level=3] [ref=e365]
+                - link "Studio Display XDR" [ref=e367]:
+                  - /url: /in/shop/buy-mac/studio-display-xdr/studio-display-xdr
+                - generic [ref=e368]:
+                  - generic [ref=e369]: Pixel sharpener.
+                  - generic [ref=e370]:
+                    - text: From ₹399900.00
+                    - superscript [ref=e372]:
+                      - generic [ref=e373]: Footnote
+                      - text: ±
+            - listitem [ref=e374]:
+              - generic [ref=e380] [cursor=pointer]:
+                - link "Apple Watch SE 3" [ref=e382]:
+                  - /url: /in/shop/buy-watch/apple-watch-se
+                - generic [ref=e383]:
+                  - generic [ref=e384]: Walk it. Talk it. Track it. Love it.
+                  - generic [ref=e385]:
+                    - text: From ₹25900.00
+                    - superscript [ref=e387]:
+                      - generic [ref=e388]: Footnote
+                      - text: ±
+          - generic:
+            - button "Previous -" [disabled]:
+              - generic:
+                - img
+              - generic: Previous -
+            - button "Next -" [ref=e389] [cursor=pointer]:
+              - img [ref=e391]
+              - generic [ref=e393]: Next -
+      - generic [ref=e396]:
+        - generic [ref=e397]:
+          - heading "The Apple Store difference." [level=2] [ref=e398]
+          - text: Even more reasons to shop with us.
+        - generic [ref=e399]:
+          - list "The Apple Store difference." [ref=e402]:
+            - listitem [ref=e403]:
+              - generic [ref=e408] [cursor=pointer]:
+                - img [ref=e410]
+                - button "No Cost EMI. Footnote ◊ Plus Instant Cashback. Footnote ∆" [ref=e413]:
+                  - paragraph [ref=e414]:
+                    - text: No Cost EMI.
+                    - superscript [ref=e416]:
+                      - generic: Footnote
+                      - text: ◊
+                    - text: Plus Instant Cashback.
+                    - superscript [ref=e418]:
+                      - generic: Footnote
+                      - text: ∆
+            - listitem [ref=e419]:
+              - generic [ref=e424] [cursor=pointer]:
+                - img [ref=e426]
+                - button "Exchange your smartphone, get ₹3100.00-₹62700.00 in credit towards a new one. Footnote †" [ref=e430]:
+                  - paragraph [ref=e431]:
+                    - text: Exchange your smartphone, get ₹3100.00-₹62700.00 in credit towards a new one.
+                    - superscript [ref=e433]:
+                      - generic: Footnote
+                      - text: †
+            - listitem [ref=e434]:
+              - generic [ref=e439] [cursor=pointer]:
+                - img [ref=e441]
+                - button "Customise your Mac." [ref=e447]:
+                  - paragraph [ref=e448]: Customise your Mac.
+            - listitem [ref=e449]:
+              - generic [ref=e454] [cursor=pointer]:
+                - img [ref=e456]
+                - button "Make them yours. Engrave a mix of emoji, names and numbers for free." [ref=e460]:
+                  - paragraph [ref=e461]: Make them yours. Engrave a mix of emoji, names and numbers for free.
+            - listitem [ref=e462]:
+              - generic [ref=e467] [cursor=pointer]:
+                - img [ref=e469]
+                - button "Enjoy free delivery, or easy pickup from an Apple Store." [ref=e473]:
+                  - paragraph [ref=e474]: Enjoy free delivery, or easy pickup from an Apple Store.
+            - listitem [ref=e475]:
+              - generic [ref=e480] [cursor=pointer]:
+                - img [ref=e482]
+                - button "Trade in your eligible Mac, Apple Watch or iPad for instant credit. Footnote † In-store only." [ref=e486]:
+                  - paragraph [ref=e487]:
+                    - generic:
+                      - text: Trade in your eligible Mac, Apple Watch or iPad for instant credit.
+                      - generic:
+                        - superscript:
+                          - generic: Footnote
+                          - text: †
+                    - text: In-store only.
+          - generic:
+            - button "Previous - The Apple Store difference." [disabled]:
+              - generic:
+                - img
+              - generic: Previous - The Apple Store difference.
+            - button "Next - The Apple Store difference." [ref=e488] [cursor=pointer]:
+              - img [ref=e490]
+              - generic [ref=e492]: Next - The Apple Store difference.
+      - generic [ref=e495]:
+        - generic [ref=e496]:
+          - heading "Help is here." [level=2] [ref=e497]
+          - text: Whenever and however you need it.
+        - generic [ref=e498]:
+          - list "Help is here." [ref=e501]:
+            - listitem [ref=e502]:
+              - generic [ref=e508] [cursor=pointer]:
+                - link "Shop with a Specialist over video. - (opens in new window)" [ref=e510]:
+                  - /url: https://contactretail.apple.com/?c=in&ag=SWSOV&pg=iphone_storemain&l=en&ap=com
+                  - generic [ref=e511]: Shop with a Specialist over video.
+                  - generic: "- (opens in new window)"
+                - generic [ref=e513]: Choose your next device in a guided, one-way video session.
+            - listitem [ref=e514]:
+              - generic [ref=e520] [cursor=pointer]:
+                - heading "APPLE SPECIALIST" [level=3] [ref=e521]
+                - button "Shop one on one with a Specialist online." [ref=e523]
+            - listitem [ref=e524]:
+              - generic [ref=e530] [cursor=pointer]:
+                - heading "Today at Apple" [level=3] [ref=e531]
+                - link "Explore Apple Intelligence - (opens in new window)" [ref=e533]:
+                  - /url: https://www.apple.com/in/today/event/spotlight-apple-intelligence?cid=rem-in-taa-store-consumer-spotlight-ai
+                  - text: Explore Apple Intelligence
+                  - generic: "- (opens in new window)"
+                - generic [ref=e534]: Come and try it for yourself in a free session at the Apple Store.
+            - listitem [ref=e535]:
+              - generic [ref=e541] [cursor=pointer]:
+                - heading "Today at Apple" [level=3] [ref=e542]
+                - link "Join free sessions at your Apple Store. - (opens in new window)" [ref=e544]:
+                  - /url: https://www.apple.com/in/today/calendar?sessions=skills&topics=daily-sessions&cid=rem-in-taa-store-fundm-cal
+                  - text: Join free sessions at your Apple Store.
+                  - generic: "- (opens in new window)"
+                - generic [ref=e545]: Learn about the latest features and how to go further with your Apple devices.
+            - listitem [ref=e546]:
+              - generic [ref=e552] [cursor=pointer]:
+                - heading "SMALL BUSINESS" [level=3] [ref=e553]
+                - link "From enterprise to small business, we’ll work with you. Footnote 1 - (opens in new window)" [ref=e555]:
+                  - /url: https://www.apple.com/in/retail/business
+                  - text: From enterprise to small business, we’ll work with you.
+                  - superscript [ref=e557]:
+                    - generic: Footnote
+                    - text: "1"
+                  - generic: "- (opens in new window)"
+            - listitem [ref=e558]:
+              - generic [ref=e564] [cursor=pointer]:
+                - heading "PERSONAL SETUP" [level=3] [ref=e565]
+                - button "Set up your new device with help from a Specialist." [ref=e567]
+                - generic [ref=e568]: Let us guide you through data transfer, the latest features and more, in an online, one-to-one session.
+            - listitem [ref=e569]:
+              - generic [ref=e573] [cursor=pointer]:
+                - generic [ref=e575]:
+                  - heading "WATCH AND LEARN" [level=3] [ref=e576]
+                  - generic [ref=e577]: Need support? Our teams are here for you.
+                - generic [ref=e578]:
+                  - generic [ref=e579]: Get a quick overview of the Apple Support App in this video.
+                  - button "Play Need support? Our teams are here for you." [ref=e580]:
+                    - generic [ref=e581]: 
+                    - generic [ref=e582]: Play
+          - generic:
+            - button "Previous - Help is here." [disabled]:
+              - generic:
+                - img
+              - generic: Previous - Help is here.
+            - button "Next - Help is here." [ref=e583] [cursor=pointer]:
+              - img [ref=e585]
+              - generic [ref=e587]: Next - Help is here.
+      - generic [ref=e590]:
+        - generic [ref=e591]:
+          - heading "Accessories." [level=2] [ref=e592]
+          - text: Essentials that pair perfectly with your favourite devices.
+        - generic [ref=e593]:
+          - list "Accessories." [ref=e596]:
+            - listitem [ref=e597]:
+              - generic [ref=e603] [cursor=pointer]:
+                - link "Here and wow. - (opens in new window)" [ref=e605]:
+                  - /url: /in/shop/accessories/all/new-arrivals
+                  - text: Here and wow.
+                  - generic: "- (opens in new window)"
+                - generic [ref=e606]:
+                  - text: The accessories you love.
+                  - text: In a fresh mix of colours.
+            - listitem [ref=e607]:
+              - generic [ref=e612] [cursor=pointer]:
+                - list "iPhone 17 Pro Silicone Case with MagSafe – Bright Guava Available colours:" [ref=e613]:
+                  - listitem "Bright Guava" [ref=e614]:
+                    - img "Bright Guava" [ref=e615]
+                  - listitem "Vanilla" [ref=e616]:
+                    - img "Vanilla" [ref=e617]
+                  - listitem "Neon Yellow" [ref=e618]:
+                    - img "Neon Yellow" [ref=e619]
+                  - listitem "Midnight" [ref=e620]:
+                    - img "Midnight" [ref=e621]
+                  - listitem "Terra Cotta" [ref=e622]:
+                    - img "Terra Cotta" [ref=e623]
+                  - listitem "Purple Fog" [ref=e624]:
+                    - img "Purple Fog" [ref=e625]
+                  - listitem [ref=e626]: +
+                - generic [ref=e628]: New
+                - heading "iPhone 17 Pro Silicone Case with MagSafe – Bright Guava - New" [level=3] [ref=e629]:
+                  - link "iPhone 17 Pro Silicone Case with MagSafe – Bright Guava - New" [ref=e630]:
+                    - /url: https://www.apple.com/in/shop/product/mhw04zm/a/iphone-17-pro-silicone-case-with-magsafe-bright-guava
+                    - generic [ref=e631]: iPhone 17 Pro Silicone Case with MagSafe – Bright Guava
+                    - generic [ref=e632]: "- New"
+                - generic [ref=e634]: MRP ₹4900.00 (Incl. of all taxes)
+            - listitem [ref=e635]:
+              - generic [ref=e640] [cursor=pointer]:
+                - list "Crossbody Strap - Bright Guava Available colours:" [ref=e641]:
+                  - listitem "Soft Pink" [ref=e642]:
+                    - img "Soft Pink" [ref=e643]
+                  - listitem "Bright Guava" [ref=e644]:
+                    - img "Bright Guava" [ref=e645]
+                  - listitem "Neon Yellow" [ref=e646]:
+                    - img "Neon Yellow" [ref=e647]
+                  - listitem "Blue" [ref=e648]:
+                    - img "Blue" [ref=e649]
+                  - listitem "Light Blue" [ref=e650]:
+                    - img "Light Blue" [ref=e651]
+                  - listitem "Tan" [ref=e652]:
+                    - img "Tan" [ref=e653]
+                  - listitem [ref=e654]: +
+                - generic [ref=e656]: New
+                - heading "Crossbody Strap - Bright Guava - New" [level=3] [ref=e657]:
+                  - link "Crossbody Strap - Bright Guava - New" [ref=e658]:
+                    - /url: https://www.apple.com/in/shop/product/mhyx4zm/a/crossbody-strap-bright-guava
+                    - generic [ref=e659]: Crossbody Strap - Bright Guava
+                    - generic [ref=e660]: "- New"
+                - generic [ref=e662]: MRP ₹5900.00 (Incl. of all taxes)
+            - listitem [ref=e663]:
+              - generic [ref=e668] [cursor=pointer]:
+                - heading "MagSafe Charger (1m)" [level=3] [ref=e669]:
+                  - link "MagSafe Charger (1m)" [ref=e670]:
+                    - /url: https://www.apple.com/in/shop/product/mgd74zm/a/magsafe-charger-1m
+                    - generic [ref=e671]: MagSafe Charger (1m)
+                - generic [ref=e673]: MRP ₹4500.00 (Incl. of all taxes)
+            - listitem [ref=e674]:
+              - generic [ref=e679] [cursor=pointer]:
+                - generic [ref=e681]: New
+                - heading "iPhone 17e Clear Case with MagSafe - New" [level=3] [ref=e682]:
+                  - link "iPhone 17e Clear Case with MagSafe - New" [ref=e683]:
+                    - /url: https://www.apple.com/in/shop/product/mhwc4zm/a/iphone-17e-clear-case-with-magsafe
+                    - generic [ref=e684]: iPhone 17e Clear Case with MagSafe
+                    - generic [ref=e685]: "- New"
+                - generic [ref=e687]: MRP ₹4900.00 (Incl. of all taxes)
+            - listitem [ref=e688]:
+              - generic [ref=e693] [cursor=pointer]:
+                - list "46mm Bright Guava Sport Loop Available colours:" [ref=e694]:
+                  - listitem "Bright Guava" [ref=e695]:
+                    - img "Bright Guava" [ref=e696]
+                  - listitem "Blue Mist" [ref=e697]:
+                    - img "Blue Mist" [ref=e698]
+                  - listitem "Cantaloupe" [ref=e699]:
+                    - img "Cantaloupe" [ref=e700]
+                  - listitem "Anchor Blue" [ref=e701]:
+                    - img "Anchor Blue" [ref=e702]
+                  - listitem "Forest" [ref=e703]:
+                    - img "Forest" [ref=e704]
+                  - listitem "Dark Grey" [ref=e705]:
+                    - img "Dark Grey" [ref=e706]
+                - generic [ref=e708]: New
+                - heading "46mm Bright Guava Sport Loop - New" [level=3] [ref=e709]:
+                  - link "46mm Bright Guava Sport Loop - New" [ref=e710]:
+                    - /url: https://www.apple.com/in/shop/product/mhyw4zm/a/46mm-bright-guava-sport-loop
+                    - generic [ref=e711]: 46mm Bright Guava Sport Loop
+                    - generic [ref=e712]: "- New"
+                - generic [ref=e714]: MRP ₹4500.00 (Incl. of all taxes)
+            - listitem [ref=e715]:
+              - generic [ref=e720] [cursor=pointer]:
+                - list "46mm Clementine Sport Band - M/L Available colours:" [ref=e721]:
+                  - listitem "Soft Pink" [ref=e722]:
+                    - img "Soft Pink" [ref=e723]
+                  - listitem "Clementine" [ref=e724]:
+                    - img "Clementine" [ref=e725]
+                  - listitem "Bright Guava" [ref=e726]:
+                    - img "Bright Guava" [ref=e727]
+                  - listitem "Anchor Blue" [ref=e728]:
+                    - img "Anchor Blue" [ref=e729]
+                  - listitem "Midnight" [ref=e730]:
+                    - img "Midnight" [ref=e731]
+                  - listitem "Starlight" [ref=e732]:
+                    - img "Starlight" [ref=e733]
+                  - listitem [ref=e734]: +
+                - generic [ref=e736]: New
+                - heading "46mm Clementine Sport Band - M/L - New" [level=3] [ref=e737]:
+                  - link "46mm Clementine Sport Band - M/L - New" [ref=e738]:
+                    - /url: https://www.apple.com/in/shop/product/mhyl4zm/a/46mm-clementine-sport-band-m-l
+                    - generic [ref=e739]: 46mm Clementine Sport Band - M/L
+                    - generic [ref=e740]: "- New"
+                - generic [ref=e742]: MRP ₹4500.00 (Incl. of all taxes)
+            - listitem [ref=e743]:
+              - generic [ref=e748] [cursor=pointer]:
+                - list "Magic Keyboard for iPad Air 13\" (M4) - US English - Black Available colours:" [ref=e749]:
+                  - listitem "White" [ref=e750]:
+                    - img "White" [ref=e751]
+                  - listitem "Black" [ref=e752]:
+                    - img "Black" [ref=e753]
+                - heading "Magic Keyboard for iPad Air 13\" (M4) - US English - Black" [level=3] [ref=e754]:
+                  - link "Magic Keyboard for iPad Air 13\" (M4) - US English - Black" [ref=e755]:
+                    - /url: https://www.apple.com/in/shop/product/mgyy4hn/a/magic-keyboard-for-ipad-air-13-m4-us-english-black
+                    - generic [ref=e756]: Magic Keyboard for iPad Air 13" (M4) - US English - Black
+                - generic [ref=e758]: MRP ₹29900.00 (Incl. of all taxes)
+            - listitem [ref=e759]:
+              - generic [ref=e764] [cursor=pointer]:
+                - heading "iPhone Air MagSafe Battery" [level=3] [ref=e765]:
+                  - link "iPhone Air MagSafe Battery" [ref=e766]:
+                    - /url: https://www.apple.com/in/shop/product/mgpg4hn/a/iphone-air-magsafe-battery
+                    - generic [ref=e767]: iPhone Air MagSafe Battery
+                - generic [ref=e769]: MRP ₹11900.00 (Incl. of all taxes)
+            - listitem [ref=e770]:
+              - generic [ref=e775] [cursor=pointer]:
+                - list "iPhone Air Bumper - Tan Available colours:" [ref=e776]:
+                  - listitem "Light Blue" [ref=e777]:
+                    - img "Light Blue" [ref=e778]
+                  - listitem "Tan" [ref=e779]:
+                    - img "Tan" [ref=e780]
+                  - listitem "Light Grey" [ref=e781]:
+                    - img "Light Grey" [ref=e782]
+                  - listitem "Black" [ref=e783]:
+                    - img "Black" [ref=e784]
+                - heading "iPhone Air Bumper - Tan" [level=3] [ref=e785]:
+                  - link "iPhone Air Bumper - Tan" [ref=e786]:
+                    - /url: https://www.apple.com/in/shop/product/mh044zm/a/iphone-air-bumper-tan
+                    - generic [ref=e787]: iPhone Air Bumper - Tan
+                - generic [ref=e789]: MRP ₹3900.00 (Incl. of all taxes)
+            - listitem [ref=e790]:
+              - generic [ref=e795] [cursor=pointer]:
+                - heading "20W USB-C Power Adapter" [level=3] [ref=e796]:
+                  - link "20W USB-C Power Adapter" [ref=e797]:
+                    - /url: https://www.apple.com/in/shop/product/muvr3hn/a/20w-usb-c-power-adapter
+                    - generic [ref=e798]: 20W USB-C Power Adapter
+                - generic [ref=e800]: MRP ₹2190.00 (Incl. of all taxes)
+            - listitem [ref=e801]:
+              - link "Explore all accessories. - (opens in new window)" [ref=e809] [cursor=pointer]:
+                - /url: /in/shop/accessories/all
+                - text: Explore all accessories.
+                - generic: "- (opens in new window)"
+          - generic:
+            - button "Previous - Accessories." [disabled]:
+              - generic:
+                - img
+              - generic: Previous - Accessories.
+            - button "Next - Accessories." [ref=e810] [cursor=pointer]:
+              - img [ref=e812]
+              - generic [ref=e814]: Next - Accessories.
+      - generic [ref=e817]:
+        - generic [ref=e818]:
+          - heading "Loud and clear." [level=2] [ref=e819]
+          - text: Unparalleled choices for rich, high-quality sound.
+        - generic [ref=e820]:
+          - list "Loud and clear." [ref=e823]:
+            - listitem [ref=e824]:
+              - generic [ref=e830] [cursor=pointer]:
+                - link "Get 3 months of Apple Music free. - (opens in new window)" [ref=e832]:
+                  - /url: https://www.apple.com/in/apple-music
+                  - text: Get 3 months of Apple Music free.
+                  - generic: "- (opens in new window)"
+                - generic [ref=e833]:
+                  - text: Included with the purchase of selected Apple devices.
+                  - superscript [ref=e835]:
+                    - generic [ref=e836]: Footnote
+                    - text: ‡
+            - listitem [ref=e837]:
+              - generic [ref=e842] [cursor=pointer]:
+                - list "AirPods Max 2 - Midnight Available colours:" [ref=e843]:
+                  - listitem "Blue" [ref=e844]:
+                    - img "Blue" [ref=e845]
+                  - listitem "Purple" [ref=e846]:
+                    - img "Purple" [ref=e847]
+                  - listitem "Midnight" [ref=e848]:
+                    - img "Midnight" [ref=e849]
+                  - listitem "Starlight" [ref=e850]:
+                    - img "Starlight" [ref=e851]
+                  - listitem "Orange" [ref=e852]:
+                    - img "Orange" [ref=e853]
+                - generic [ref=e855]: New
+                - heading "AirPods Max 2 - Midnight - New" [level=3] [ref=e856]:
+                  - link "AirPods Max 2 - Midnight - New" [ref=e857]:
+                    - /url: https://www.apple.com/in/shop/product/mhwk4hn/a/midnight
+                    - generic [ref=e858]: AirPods Max 2 - Midnight
+                    - generic [ref=e859]: "- New"
+                - generic [ref=e861]: MRP ₹67900.00 (Incl. of all taxes)
+            - listitem [ref=e862]:
+              - generic [ref=e867] [cursor=pointer]:
+                - generic [ref=e869]: Free Engraving
+                - heading "AirPods Pro 3 - Free Engraving" [level=3] [ref=e870]:
+                  - link "AirPods Pro 3 - Free Engraving" [ref=e871]:
+                    - /url: https://www.apple.com/in/shop/product/mfhp4hn/a
+                    - generic [ref=e872]: AirPods Pro 3
+                    - generic [ref=e873]: "- Free Engraving"
+                - generic [ref=e875]: MRP ₹25900.00 (Incl. of all taxes)
+            - listitem [ref=e876]:
+              - generic [ref=e881] [cursor=pointer]:
+                - generic [ref=e883]: Free Engraving
+                - heading "AirPods 4 with Active Noise Cancellation - Free Engraving" [level=3] [ref=e884]:
+                  - link "AirPods 4 with Active Noise Cancellation - Free Engraving" [ref=e885]:
+                    - /url: https://www.apple.com/in/shop/product/mxp93hn/a/with-active-noise-cancellation
+                    - generic [ref=e886]: AirPods 4 with Active Noise Cancellation
+                    - generic [ref=e887]: "- Free Engraving"
+                - generic [ref=e889]: MRP ₹17900.00 (Incl. of all taxes)
+            - listitem [ref=e890]:
+              - generic [ref=e895] [cursor=pointer]:
+                - list "Powerbeats Pro 2 – High-Performance Earbuds – Electric Orange Available colours:" [ref=e896]:
+                  - listitem "Jet Black" [ref=e897]:
+                    - img "Jet Black" [ref=e898]
+                  - listitem "Quick Sand" [ref=e899]:
+                    - img "Quick Sand" [ref=e900]
+                  - listitem "Hyper Purple" [ref=e901]:
+                    - img "Hyper Purple" [ref=e902]
+                  - listitem "Electric Orange" [ref=e903]:
+                    - img "Electric Orange" [ref=e904]
+                - heading "Powerbeats Pro 2 – High-Performance Earbuds – Electric Orange" [level=3] [ref=e905]:
+                  - link "Powerbeats Pro 2 – High-Performance Earbuds – Electric Orange" [ref=e906]:
+                    - /url: https://www.apple.com/in/shop/product/mx743zm/a/powerbeats-pro-2-high-performance-earbuds-electric-orange
+                    - generic [ref=e907]: Powerbeats Pro 2 – High-Performance Earbuds – Electric Orange
+                - generic [ref=e909]: MRP ₹29900.00 (Incl. of all taxes)
+            - listitem [ref=e910]:
+              - generic [ref=e915] [cursor=pointer]:
+                - list "HomePod - Midnight Available colours:" [ref=e916]:
+                  - listitem "Midnight" [ref=e917]:
+                    - img "Midnight" [ref=e918]
+                  - listitem "White" [ref=e919]:
+                    - img "White" [ref=e920]
+                - heading "HomePod - Midnight" [level=3] [ref=e921]:
+                  - link "HomePod - Midnight" [ref=e922]:
+                    - /url: https://www.apple.com/in/shop/product/mdew4hn/a/midnight
+                    - generic [ref=e923]: HomePod - Midnight
+                - generic [ref=e925]: MRP ₹32900.00 (Incl. of all taxes)
+            - listitem [ref=e926]:
+              - generic [ref=e931] [cursor=pointer]:
+                - list "HomePod mini - Orange Available colours:" [ref=e932]:
+                  - listitem "Blue" [ref=e933]:
+                    - img "Blue" [ref=e934]
+                  - listitem "Midnight" [ref=e935]:
+                    - img "Midnight" [ref=e936]
+                  - listitem "White" [ref=e937]:
+                    - img "White" [ref=e938]
+                  - listitem "Yellow" [ref=e939]:
+                    - img "Yellow" [ref=e940]
+                  - listitem "Orange" [ref=e941]:
+                    - img "Orange" [ref=e942]
+                - heading "HomePod mini - Orange" [level=3] [ref=e943]:
+                  - link "HomePod mini - Orange" [ref=e944]:
+                    - /url: https://www.apple.com/in/shop/product/mj2d3hn/a/orange
+                    - generic [ref=e945]: HomePod mini - Orange
+                - generic [ref=e947]: MRP ₹10900.00 (Incl. of all taxes)
+            - listitem [ref=e948]:
+              - generic [ref=e953] [cursor=pointer]:
+                - list "Beats Solo 4 – On-Ear Wireless Headphones – Cloud Pink Available colours:" [ref=e954]:
+                  - listitem "Matt Black" [ref=e955]:
+                    - img "Matt Black" [ref=e956]
+                  - listitem "Slate Blue" [ref=e957]:
+                    - img "Slate Blue" [ref=e958]
+                  - listitem "Cloud Pink" [ref=e959]:
+                    - img "Cloud Pink" [ref=e960]
+                - heading "Beats Solo 4 – On-Ear Wireless Headphones – Cloud Pink" [level=3] [ref=e961]:
+                  - link "Beats Solo 4 – On-Ear Wireless Headphones – Cloud Pink" [ref=e962]:
+                    - /url: https://www.apple.com/in/shop/product/muw33zm/a/beats-solo-4-on-ear-wireless-headphones-cloud-pink
+                    - generic [ref=e963]: Beats Solo 4 – On-Ear Wireless Headphones – Cloud Pink
+                - generic [ref=e965]: MRP ₹22900.00 (Incl. of all taxes)
+            - listitem [ref=e966]:
+              - generic [ref=e971] [cursor=pointer]:
+                - list "Beats Pill – Wireless Bluetooth® Speaker – Statement Red Available colours:" [ref=e972]:
+                  - listitem "Matt Black" [ref=e973]:
+                    - img "Matt Black" [ref=e974]
+                  - listitem "Statement Red" [ref=e975]:
+                    - img "Statement Red" [ref=e976]
+                  - listitem "Champagne Gold" [ref=e977]:
+                    - img "Champagne Gold" [ref=e978]
+                - heading "Beats Pill – Wireless Bluetooth® Speaker – Statement Red" [level=3] [ref=e979]:
+                  - link "Beats Pill – Wireless Bluetooth® Speaker – Statement Red" [ref=e980]:
+                    - /url: https://www.apple.com/in/shop/product/mwqw3zm/a/beats-pill-wireless-bluetooth-speaker-statement-red
+                    - generic [ref=e981]: Beats Pill – Wireless Bluetooth® Speaker – Statement Red
+                - generic [ref=e983]: MRP ₹16900.00 (Incl. of all taxes)
+          - generic:
+            - button "Previous - Loud and clear." [disabled]:
+              - generic:
+                - img
+              - generic: Previous - Loud and clear.
+            - button "Next - Loud and clear." [ref=e984] [cursor=pointer]:
+              - img [ref=e986]
+              - generic [ref=e988]: Next - Loud and clear.
+      - generic [ref=e991]:
+        - generic [ref=e992]:
+          - heading "Nike x Beats." [level=2] [ref=e993]
+          - text: Sport with style
+        - generic [ref=e994]:
+          - list "Nike x Beats." [ref=e997]:
+            - listitem [ref=e998]:
+              - generic [ref=e1004] [cursor=pointer]:
+                - heading "ACCESSORIES" [level=3] [ref=e1005]
+                - link "Two icons join forces to level up your workout. - (opens in new window)" [ref=e1007]:
+                  - /url: /in/shop/accessories/all/beats-featured
+                  - text: Two icons join forces to level up your workout.
+                  - generic: "- (opens in new window)"
+            - listitem [ref=e1008]:
+              - generic [ref=e1013] [cursor=pointer]:
+                - generic [ref=e1015]: New
+                - heading "Powerbeats Pro 2 – Nike Special Edition - New" [level=3] [ref=e1016]:
+                  - link "Powerbeats Pro 2 – Nike Special Edition - New" [ref=e1017]:
+                    - /url: https://www.apple.com/in/shop/product/mj2d4zm/a/powerbeats-pro-2-nike-special-edition
+                    - generic [ref=e1018]: Powerbeats Pro 2 – Nike Special Edition
+                    - generic [ref=e1019]: "- New"
+                - generic [ref=e1021]: MRP ₹29900.00 (Incl. of all taxes)
+            - listitem [ref=e1022]:
+              - generic [ref=e1027] [cursor=pointer]:
+                - list "46mm Volt Splash Nike Sport Loop Available colours:" [ref=e1028]:
+                  - listitem "Midnight Black" [ref=e1029]:
+                    - img "Midnight Black" [ref=e1030]
+                  - listitem "Alpenglow Pink" [ref=e1031]:
+                    - img "Alpenglow Pink" [ref=e1032]
+                  - listitem "Blue Ribbon" [ref=e1033]:
+                    - img "Blue Ribbon" [ref=e1034]
+                  - listitem "Veiled Grey" [ref=e1035]:
+                    - img "Veiled Grey" [ref=e1036]
+                  - listitem "Volt Splash" [ref=e1037]:
+                    - img "Volt Splash" [ref=e1038]
+                - heading "46mm Volt Splash Nike Sport Loop" [level=3] [ref=e1039]:
+                  - link "46mm Volt Splash Nike Sport Loop" [ref=e1040]:
+                    - /url: https://www.apple.com/in/shop/product/mgd24zm/a/46mm-volt-splash-nike-sport-loop
+                    - generic [ref=e1041]: 46mm Volt Splash Nike Sport Loop
+                - generic [ref=e1043]: MRP ₹4500.00 (Incl. of all taxes)
+            - listitem [ref=e1044]:
+              - generic [ref=e1049] [cursor=pointer]:
+                - list "Beats iPhone 17 Pro Max Kickstand Case with MagSafe and Camera Control - Lime Stone Available colours:" [ref=e1050]:
+                  - listitem "Lime Stone" [ref=e1051]:
+                    - img "Lime Stone" [ref=e1052]
+                  - listitem "Pebble Pink" [ref=e1053]:
+                    - img "Pebble Pink" [ref=e1054]
+                  - listitem "Bedrock Blue" [ref=e1055]:
+                    - img "Bedrock Blue" [ref=e1056]
+                  - listitem "Granite Grey" [ref=e1057]:
+                    - img "Granite Grey" [ref=e1058]
+                - heading "Beats iPhone 17 Pro Max Kickstand Case with MagSafe and Camera Control - Lime Stone" [level=3] [ref=e1059]:
+                  - link "Beats iPhone 17 Pro Max Kickstand Case with MagSafe and Camera Control - Lime Stone" [ref=e1060]:
+                    - /url: https://www.apple.com/in/shop/product/mgtq4ll/a/beats-iphone-17-pro-max-kickstand-case-with-magsafe-and-camera-control-lime-stone
+                    - generic [ref=e1061]: Beats iPhone 17 Pro Max Kickstand Case with MagSafe and Camera Control - Lime Stone
+                - generic [ref=e1063]: MRP ₹5900.00 (Incl. of all taxes)
+            - listitem [ref=e1064]:
+              - generic [ref=e1070] [cursor=pointer]:
+                - heading "Apple Music" [level=3] [ref=e1071]
+                - link "Level up your workout with Nike playlists. - (opens in new window)" [ref=e1073]:
+                  - /url: https://music.apple.com/in/curator/nike/1151621339?itscg=11000&itsct=asabeats_nike26
+                  - text: Level up your workout with Nike playlists.
+                  - generic: "- (opens in new window)"
+                - generic [ref=e1074]: Listen to curated workout collections on Apple Music with the special edition Nike Powerbeats Pro 2.
+            - listitem [ref=e1075]:
+              - generic [ref=e1080] [cursor=pointer]:
+                - list "Powerbeats Pro 2 – High-Performance Earbuds – Jet Black Available colours:" [ref=e1081]:
+                  - listitem "Jet Black" [ref=e1082]:
+                    - img "Jet Black" [ref=e1083]
+                  - listitem "Quick Sand" [ref=e1084]:
+                    - img "Quick Sand" [ref=e1085]
+                  - listitem "Hyper Purple" [ref=e1086]:
+                    - img "Hyper Purple" [ref=e1087]
+                  - listitem "Electric Orange" [ref=e1088]:
+                    - img "Electric Orange" [ref=e1089]
+                - heading "Powerbeats Pro 2 – High-Performance Earbuds – Jet Black" [level=3] [ref=e1090]:
+                  - link "Powerbeats Pro 2 – High-Performance Earbuds – Jet Black" [ref=e1091]:
+                    - /url: https://www.apple.com/in/shop/product/mx723zm/a/powerbeats-pro-2-high-performance-earbuds-jet-black
+                    - generic [ref=e1092]: Powerbeats Pro 2 – High-Performance Earbuds – Jet Black
+                - generic [ref=e1094]: MRP ₹29900.00 (Incl. of all taxes)
+            - listitem [ref=e1095]:
+              - generic [ref=e1100] [cursor=pointer]:
+                - list "46mm Veiled Grey Nike Sport Band - S/M Available colours:" [ref=e1101]:
+                  - listitem "Midnight Black" [ref=e1102]:
+                    - img "Midnight Black" [ref=e1103]
+                  - listitem "Alpenglow Pink" [ref=e1104]:
+                    - img "Alpenglow Pink" [ref=e1105]
+                  - listitem "Blue Ribbon" [ref=e1106]:
+                    - img "Blue Ribbon" [ref=e1107]
+                  - listitem "Veiled Grey" [ref=e1108]:
+                    - img "Veiled Grey" [ref=e1109]
+                  - listitem "Volt Splash" [ref=e1110]:
+                    - img "Volt Splash" [ref=e1111]
+                - heading "46mm Veiled Grey Nike Sport Band - S/M" [level=3] [ref=e1112]:
+                  - link "46mm Veiled Grey Nike Sport Band - S/M" [ref=e1113]:
+                    - /url: https://www.apple.com/in/shop/product/mgc44zm/a/46mm-veiled-grey-nike-sport-band-s-m
+                    - generic [ref=e1114]: 46mm Veiled Grey Nike Sport Band - S/M
+                - generic [ref=e1116]: MRP ₹4500.00 (Incl. of all taxes)
+            - listitem [ref=e1117]:
+              - generic [ref=e1122] [cursor=pointer]:
+                - list "Beats iPhone 17 Pro Rugged Case with MagSafe and Camera Control – Everest Black Available colours:" [ref=e1123]:
+                  - listitem "Sierra Orange" [ref=e1124]:
+                    - img "Sierra Orange" [ref=e1125]
+                  - listitem "Rocky Blue" [ref=e1126]:
+                    - img "Rocky Blue" [ref=e1127]
+                  - listitem "Alpine Grey" [ref=e1128]:
+                    - img "Alpine Grey" [ref=e1129]
+                  - listitem "Everest Black" [ref=e1130]:
+                    - img "Everest Black" [ref=e1131]
+                - heading "Beats iPhone 17 Pro Rugged Case with MagSafe and Camera Control – Everest Black" [level=3] [ref=e1132]:
+                  - link "Beats iPhone 17 Pro Rugged Case with MagSafe and Camera Control – Everest Black" [ref=e1133]:
+                    - /url: https://www.apple.com/in/shop/product/mgjm4ll/a/beats-iphone-17-pro-rugged-case-with-magsafe-and-camera-control-everest-black
+                    - generic [ref=e1134]: Beats iPhone 17 Pro Rugged Case with MagSafe and Camera Control – Everest Black
+                - generic [ref=e1136]: MRP ₹7900.00 (Incl. of all taxes)
+          - generic:
+            - button "Previous - Nike x Beats." [disabled]:
+              - generic:
+                - img
+              - generic: Previous - Nike x Beats.
+            - button "Next - Nike x Beats." [ref=e1137] [cursor=pointer]:
+              - img [ref=e1139]
+              - generic [ref=e1141]: Next - Nike x Beats.
+      - generic [ref=e1144]:
+        - generic [ref=e1145]:
+          - heading "The Apple experience." [level=2] [ref=e1146]
+          - text: Do even more with Apple products and services.
+        - generic [ref=e1147]:
+          - list "The Apple experience." [ref=e1150]:
+            - listitem [ref=e1151]:
+              - link "Apple Intelligence. Create, communicate and get things done effortlessly. Footnote 2 - (opens in new window)" [ref=e1159] [cursor=pointer]:
+                - /url: https://www.apple.com/in/apple-intelligence
+                - generic: Apple Intelligence.
+                - text: Create, communicate and get things done effortlessly.
+                - superscript [ref=e1161]:
+                  - generic: Footnote
+                  - text: "2"
+                - generic: "- (opens in new window)"
+            - listitem [ref=e1162]:
+              - generic [ref=e1168] [cursor=pointer]:
+                - heading "APPLE STORE APP" [level=3] [ref=e1169]:
+                  - paragraph [ref=e1170]: APPLE STORE APP
+                - button "Put your bow on it." [ref=e1172]
+                - generic [ref=e1173]: Make the gift unmistakably theirs with a personalised message created especially for them.
+            - listitem [ref=e1174]:
+              - link "Four Apple services. One easy subscription. - (opens in new window)" [ref=e1182] [cursor=pointer]:
+                - /url: https://www.apple.com/in/apple-one
+                - text: Four Apple services. One easy subscription.
+                - generic: "- (opens in new window)"
+            - listitem [ref=e1183]:
+              - generic [ref=e1189] [cursor=pointer]:
+                - link "We’ve got you covered. - Apple Care+ - (opens in new window)" [ref=e1191]:
+                  - /url: https://www.apple.com/in/support/products
+                  - text: We’ve got you covered.
+                  - generic: "- Apple Care+"
+                  - generic: "- (opens in new window)"
+                - generic [ref=e1192]: AppleCare+ now comes with unlimited repairs for accidental damage protection.
+            - listitem [ref=e1193]:
+              - generic [ref=e1199] [cursor=pointer]:
+                - heading "HOME" [level=3] [ref=e1200]
+                - link "See how one app can control your entire home. - (opens in new window)" [ref=e1202]:
+                  - /url: https://www.apple.com/in/ios/home
+                  - text: See how one app can control your entire home.
+                  - generic: "- (opens in new window)"
+          - generic:
+            - button "Previous - The Apple experience." [disabled]:
+              - generic:
+                - img
+              - generic: Previous - The Apple experience.
+            - button "Next - The Apple experience." [ref=e1203] [cursor=pointer]:
+              - img [ref=e1205]
+              - generic [ref=e1207]: Next - The Apple experience.
+      - generic [ref=e1210]:
+        - generic [ref=e1211]:
+          - heading "Savings and offers." [level=2] [ref=e1212]
+          - text: Exclusive deals, special stores and more.
+        - generic [ref=e1213]:
+          - list "<string astro:id=\"text asset\" astro:keyPath=\"pub.step0.shelf.special_stores.h_india\" />" [ref=e1216]:
+            - listitem [ref=e1217]:
+              - generic [ref=e1223] [cursor=pointer]:
+                - heading "EDUCATION" [level=3] [ref=e1224]
+                - link "Buy a new Mac or iPad with education savings. Footnote 1 - (opens in new window)" [ref=e1226]:
+                  - /url: /in/shop/education-pricing
+                  - text: Buy a new Mac or iPad with education savings.
+                  - superscript [ref=e1228]:
+                    - generic: Footnote
+                    - text: "1"
+                  - generic: "- (opens in new window)"
+          - generic:
+            - button "Previous -" [disabled]:
+              - generic:
+                - img
+              - generic: Previous -
+            - button "Next -" [disabled]:
+              - generic:
+                - img
+              - generic: Next -
+      - generic [ref=e1229]:
+        - heading "Quick Links" [level=2] [ref=e1230]
+        - navigation "Quick Links" [ref=e1232]:
+          - list [ref=e1233]:
+            - listitem [ref=e1234]:
+              - link "Find a Store (opens in new window)" [ref=e1235] [cursor=pointer]:
+                - /url: https://www.apple.com/in/retail
+                - text: Find a Store
+                - generic [ref=e1236]: (opens in new window)
+            - listitem [ref=e1237]:
+              - link "Order Status (opens in new window)" [ref=e1238] [cursor=pointer]:
+                - /url: https://secure.store.apple.com/in/shop/order/list
+                - text: Order Status
+                - generic [ref=e1239]: (opens in new window)
+            - listitem [ref=e1240]:
+              - link "Shopping Help (opens in new window)" [ref=e1241] [cursor=pointer]:
+                - /url: /in/shop/help
+                - text: Shopping Help
+                - generic [ref=e1242]: (opens in new window)
+            - listitem [ref=e1243]:
+              - link "Your Saves (opens in new window)" [ref=e1244] [cursor=pointer]:
+                - /url: /in/shop/yoursaves
+                - text: Your Saves
+                - generic [ref=e1245]: (opens in new window)
+    - contentinfo "Footer" [ref=e1246]:
+      - generic [ref=e1247]:
+        - heading "Footer" [level=2] [ref=e1248]
+        - heading "footnotes" [level=3] [ref=e1249]
+        - generic [ref=e1250]:
+          - generic [ref=e1251]:
+            - list "Footnotes" [ref=e1254]:
+              - listitem [ref=e1255]:
+                - generic [ref=e1256]: Footnote
+                - generic [ref=e1257]:
+                  - text: ◊ No Cost EMI is available with the purchase of an eligible product made using qualifying cards on 3- or 6-month tenures from most leading card issuers. Monthly pricing is rounded to the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card issuer’s terms and conditions. Minimum order spend applies as per your card issuer’s threshold. No Cost EMI is not available to Business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Card eligibility is subject to terms and conditions between you and your card issuer. Offer may be revised or withdrawn at any time without any prior notice.
+                  - link "Terms apply (opens in new window)" [ref=e1258] [cursor=pointer]:
+                    - /url: /in/shop/browse/financing/terms
+                    - text: Terms apply
+                    - generic [ref=e1259]: (opens in new window)
+                  - text: .
+              - listitem [ref=e1260]:
+                - generic [ref=e1261]: Footnote
+                - generic [ref=e1262]:
+                  - text: ∆ Instant cashback is available with the purchase of an eligible product with qualifying American Express, Axis Bank and ICICI Bank cards only. Minimum transaction value of ₹10001.00 applies. Learn more about instant cashback amounts and eligible devices. Instant cashback is available for up to two orders per rolling 90-day period with an eligible card. Card eligibility is subject to terms and conditions between you and your card issuer. Total transaction value is calculated after any trade-in credit or eligible discount is applied. Any subsequent order adjustment(s) or cancellation(s) may result in instant cashback being recalculated, and any refund may be adjusted to account for instant cashback clawback; this may result in no refund being made to you. Offer may be revised or withdrawn at any time without any prior notice.
+                  - link "Additional terms apply. (opens in new window)" [ref=e1263] [cursor=pointer]:
+                    - /url: /in/shop/browse/financing/terms
+                    - text: Additional terms apply.
+                    - generic [ref=e1264]: (opens in new window)
+                  - text: Instant cashback is not available to Business customers and cannot be combined with Apple Store for Education or Corporate Employee Purchase Plan pricing. Multiple separate orders cannot be combined for instant cashback.
+              - listitem [ref=e1265]:
+                - generic [ref=e1266]: Footnote
+                - text: ± Listed pricing is Maximum Retail Price (inclusive of all taxes).
+              - listitem [ref=e1267]:
+                - generic [ref=e1268]: Footnote
+                - text: † Mac, iPad and Apple Watch trade-in is available only in-store in India. Apple Retail Online in India does not offer trade-in for Mac, iPad and Apple Watch. Trade‑in values will vary based on the condition, year and configuration of your eligible trade‑in device. Not all devices are eligible for credit. You must be at least the age of majority to be eligible to trade in for credit. Trade‑in value may be applied towards a qualifying new device purchase. Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made. Sales tax may be assessed on full value of a new device purchase. In-store trade‑in requires presentation of a valid photo ID (local law may require saving this information). Some stores may have additional requirements. Apple or its trade‑in partners reserve the right to refuse, cancel or limit the quantity of any trade‑in transaction for any reason. More details are available from Apple’s trade‑in partner for trade‑in and recycling of eligible devices. Restrictions and limitations may apply.
+              - listitem [ref=e1269]:
+                - generic [ref=e1270]: Footnote
+                - generic [ref=e1271]:
+                  - text: ‡ New subscribers only. ₹119.00/month after trial. Offer is available for new Apple Music subscribers with a new eligible device for a limited time only. Offer redemption for eligible audio devices requires connecting or pairing to an Apple device running the latest iOS or iPadOS. Offer redemption for Apple Watch requires connecting or pairing to an iPhone running the latest iOS. Offer good for three months after eligible device activation. Only one offer per Apple Account, regardless of the number of eligible devices you purchase. Plan automatically renews until cancelled. Restrictions and other
+                  - link "offer terms (opens in new window)" [ref=e1272] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/promo
+                    - generic [ref=e1273]: offer
+                    - text: terms
+                    - generic [ref=e1274]: (opens in new window)
+                  - text: apply.
+              - listitem [ref=e1275]:
+                - generic [ref=e1276]: Footnote
+                - text: ※ Monthly pricing is after purchase using EMI with qualifying cards at 15.99% p.a. over a 6‑month tenure. Monthly pricing is rounded to the nearest rupee. Exact pricing will be provided by your card issuer, subject to your card issuer’s terms and conditions.
+              - listitem [ref=e1277]:
+                - generic [ref=e1278]: Footnote
+                - generic [ref=e1279]: "1."
+                - generic [ref=e1280]: Special pricing available to qualified customers. To learn more about how to start qualifying for special pricing, talk to an Apple Specialist in a store or give us a call on 000800 040 1966.
+              - listitem [ref=e1281]:
+                - generic [ref=e1282]: Footnote
+                - generic [ref=e1283]: "2."
+                - generic [ref=e1284]:
+                  - text: Apple Intelligence is available in beta. Some features may not be available in all regions or languages. For feature and language availability and system requirements, see
+                  - link "support.apple.com/121115 (opens in new window)" [ref=e1285] [cursor=pointer]:
+                    - /url: https://support.apple.com/en-in/121115
+                    - text: support.apple.com/121115
+                    - generic [ref=e1286]: (opens in new window)
+                  - text: .
+            - img
+            - img
+          - paragraph [ref=e1287]: We use your location to show you delivery options faster. We found your location using your IP address or because you entered it during a previous visit to Apple.
+        - navigation "Breadcrumbs" [ref=e1288]:
+          - link "Apple" [ref=e1289] [cursor=pointer]:
+            - /url: https://www.apple.com/in/
+            - generic [ref=e1291]: Apple
+          - generic [ref=e1292]:
+            - list:
+              - listitem [ref=e1293]: Apple Store Online
+        - navigation "More Apple Store Links" [ref=e1294]:
+          - generic [ref=e1295]:
+            - generic:
+              - heading "Shop and Learn" [level=3]:
+                - generic: Shop and Learn
+              - list:
+                - listitem [ref=e1296]:
+                  - link "Store" [ref=e1297] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/shop/goto/store
+                - listitem [ref=e1298]:
+                  - link "Mac" [ref=e1299] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/mac/
+                - listitem [ref=e1300]:
+                  - link "iPad" [ref=e1301] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/ipad/
+                - listitem [ref=e1302]:
+                  - link "iPhone" [ref=e1303] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/iphone/
+                - listitem [ref=e1304]:
+                  - link "Watch" [ref=e1305] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/watch/
+                - listitem [ref=e1306]:
+                  - link "AirPods" [ref=e1307] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/airpods/
+                - listitem [ref=e1308]:
+                  - link "TV & Home" [ref=e1309] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/tv/
+                - listitem [ref=e1310]:
+                  - link "AirTag" [ref=e1311] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/airtag/
+                - listitem [ref=e1312]:
+                  - link "Accessories" [ref=e1313] [cursor=pointer]:
+                    - /url: /in/shop/accessories/all
+                - listitem [ref=e1314]:
+                  - link "Gift Cards" [ref=e1315] [cursor=pointer]:
+                    - /url: /in/shop/gift-cards
+            - generic:
+              - heading "Apple Wallet" [level=3]:
+                - generic: Apple Wallet
+              - list:
+                - listitem [ref=e1316]:
+                  - link "Wallet" [ref=e1317] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/wallet/
+          - generic [ref=e1318]:
+            - generic:
+              - heading "Account" [level=3]:
+                - generic: Account
+              - list:
+                - listitem [ref=e1319]:
+                  - link "Manage Your Apple Account" [ref=e1320] [cursor=pointer]:
+                    - /url: https://appleid.apple.com/
+                - listitem [ref=e1321]:
+                  - link "Apple Store Account" [ref=e1322] [cursor=pointer]:
+                    - /url: https://secure.store.apple.com/in/shop/account/home
+                - listitem [ref=e1323]:
+                  - link "iCloud.com" [ref=e1324] [cursor=pointer]:
+                    - /url: https://www.icloud.com
+            - generic:
+              - heading "Entertainment" [level=3]:
+                - generic: Entertainment
+              - list:
+                - listitem [ref=e1325]:
+                  - link "Apple One" [ref=e1326] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-one/
+                - listitem [ref=e1327]:
+                  - link "Apple TV" [ref=e1328] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-tv-plus/
+                - listitem [ref=e1329]:
+                  - link "Apple Music" [ref=e1330] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-music/
+                - listitem [ref=e1331]:
+                  - link "Apple Arcade" [ref=e1332] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-arcade/
+                - listitem [ref=e1333]:
+                  - link "Apple Podcasts" [ref=e1334] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-podcasts/
+                - listitem [ref=e1335]:
+                  - link "Apple Books" [ref=e1336] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-books/
+                - listitem [ref=e1337]:
+                  - link "App Store" [ref=e1338] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/app-store/
+          - generic [ref=e1339]:
+            - generic:
+              - heading "Apple Store" [level=3]:
+                - generic: Apple Store
+              - list:
+                - listitem [ref=e1340]:
+                  - link "Find a Store" [ref=e1341] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/retail/
+                - listitem [ref=e1342]:
+                  - link "Genius Bar" [ref=e1343] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/retail/geniusbar/
+                - listitem [ref=e1344]:
+                  - link "Today at Apple" [ref=e1345] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/today/
+                - listitem [ref=e1346]:
+                  - link "Apple Summer Camp" [ref=e1347] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/today/camp/
+                - listitem [ref=e1348]:
+                  - link "Ways to Buy" [ref=e1349] [cursor=pointer]:
+                    - /url: /in/shop/ways-to-buy
+                - listitem [ref=e1350]:
+                  - link "Apple Trade In" [ref=e1351] [cursor=pointer]:
+                    - /url: /in/shop/trade-in
+                - listitem [ref=e1352]:
+                  - link "Recycling Programme" [ref=e1353] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/recycling/
+                - listitem [ref=e1354]:
+                  - link "Order Status" [ref=e1355] [cursor=pointer]:
+                    - /url: https://secure.store.apple.com/in/shop/order/list
+                - listitem [ref=e1356]:
+                  - link "Shopping Help" [ref=e1357] [cursor=pointer]:
+                    - /url: /in/shop/help
+          - generic [ref=e1358]:
+            - generic:
+              - heading "For Business" [level=3]:
+                - generic: For Business
+              - list:
+                - listitem [ref=e1359]:
+                  - link "Apple and Business" [ref=e1360] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/business/
+            - generic:
+              - heading "For Education" [level=3]:
+                - generic: For Education
+              - list:
+                - listitem [ref=e1361]:
+                  - link "Apple and Education" [ref=e1362] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/education/
+                - listitem [ref=e1363]:
+                  - link "Shop for Education" [ref=e1364] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/education/k12/how-to-buy/
+                - listitem [ref=e1365]:
+                  - link "Shop for College" [ref=e1366] [cursor=pointer]:
+                    - /url: /in/shop/browse/home/education_routing
+            - generic:
+              - heading "For Healthcare" [level=3]:
+                - generic: For Healthcare
+              - list:
+                - listitem [ref=e1367]:
+                  - link "Apple in Healthcare" [ref=e1368] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/healthcare/
+                - listitem [ref=e1369]:
+                  - link "Health on Apple Watch" [ref=e1370] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/healthcare/apple-watch/
+          - generic [ref=e1371]:
+            - generic:
+              - heading "Apple Values" [level=3]:
+                - generic: Apple Values
+              - list:
+                - listitem [ref=e1372]:
+                  - link "Accessibility" [ref=e1373] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/accessibility/
+                - listitem [ref=e1374]:
+                  - link "Environment" [ref=e1375] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/environment/
+                - listitem [ref=e1376]:
+                  - link "Privacy" [ref=e1377] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/privacy/
+                - listitem [ref=e1378]:
+                  - link "Supply Chain" [ref=e1379] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/supply-chain/
+            - generic:
+              - heading "About Apple" [level=3]:
+                - generic: About Apple
+              - list:
+                - listitem [ref=e1380]:
+                  - link "Newsroom" [ref=e1381] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/newsroom/
+                - listitem [ref=e1382]:
+                  - link "Apple Leadership" [ref=e1383] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/leadership/
+                - listitem [ref=e1384]:
+                  - link "Career Opportunities" [ref=e1385] [cursor=pointer]:
+                    - /url: https://www.apple.com/jobs/in/
+                - listitem [ref=e1386]:
+                  - link "Investors" [ref=e1387] [cursor=pointer]:
+                    - /url: https://investor.apple.com
+                - listitem [ref=e1388]:
+                  - link "Ethics & Compliance" [ref=e1389] [cursor=pointer]:
+                    - /url: https://www.apple.com/compliance
+                - listitem [ref=e1390]:
+                  - link "Events" [ref=e1391] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/apple-events/
+                - listitem [ref=e1392]:
+                  - link "Contact Apple" [ref=e1393] [cursor=pointer]:
+                    - /url: https://www.apple.com/in/contact/
+        - generic [ref=e1394]:
+          - paragraph [ref=e1396]:
+            - text: "More ways to shop:"
+            - link "Find an Apple Store" [ref=e1398] [cursor=pointer]:
+              - /url: https://www.apple.com/in/retail
+            - text: or
+            - link "other retailer" [ref=e1399] [cursor=pointer]:
+              - /url: https://locate.apple.com
+            - text: near you. Or call
+            - generic [ref=e1400]: 000800 040 1966
+            - text: .
+          - link "India" [ref=e1402] [cursor=pointer]:
+            - /url: https://www.apple.com/choose-your-country
+          - generic [ref=e1403]:
+            - generic [ref=e1404]: Copyright © 2026 Apple Inc. All rights reserved.
+            - list [ref=e1405]:
+              - listitem [ref=e1406]:
+                - link "Privacy Policy" [ref=e1407] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/privacy/privacy-policy
+              - listitem [ref=e1408]:
+                - link "Terms of Use" [ref=e1409] [cursor=pointer]:
+                  - /url: http://www.apple.com/legal/internet-services/terms/site.html
+              - listitem [ref=e1410]:
+                - link "Sales Policy" [ref=e1411] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/legal/sales-support
+              - listitem [ref=e1412]:
+                - link "Legal" [ref=e1413] [cursor=pointer]:
+                  - /url: https://www.apple.com/in/legal
+              - listitem [ref=e1414]:
+                - link "Site Map" [ref=e1415] [cursor=pointer]:
+                  - /url: /in/shop/browse/sitemap
+  - generic:
+    - status [ref=e1416]
+    - status [ref=e1417]
+    - status [ref=e1418]
+    - status [ref=e1419]
+    - status [ref=e1420]
+    - status [ref=e1421]
+    - status [ref=e1422]
+    - status [ref=e1423]
+    - status [ref=e1424]
+    - status [ref=e1425]
+    - status [ref=e1426]
+    - status [ref=e1427]

@@ -1,0 +1,11 @@
+Deleted tools/firecrawl_search.py
+Deleted tools/run_youtube_automation.py
+Deleted tools/write_pdf_report.py
+Deleted tools/yt_extract_ai_tools.py
+Deleted tools/yt_fetch_videos.py
+Deleted tools/yt_search_channels.py
+Deleted tools/firecrawl_search.py
+Deleted tools/write_pdf_report.py
+Deleted tools/yt_extract_ai_tools.py
+Deleted tools/yt_fetch_videos.py
+Deleted tools/yt_search_channels.py
