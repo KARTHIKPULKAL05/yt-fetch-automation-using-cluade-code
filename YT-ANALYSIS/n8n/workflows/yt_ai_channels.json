@@ -1,0 +1,178 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "url": "{{ $json[\"query\"] }}",
+        "options": {
+          "headers": {
+            "Authorization": "Bearer {{ $env.FIRECRAWL_API_KEY }}"
+          },
+          "method": "POST",
+          "json": {
+            "url": "{{ $json[\"query\"] }}",
+            "includeHtml": false
+          }
+        }
+      },
+      "name": "Firecrawl Search",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 1,
+      "position": [
+        250,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "functionCode": "const urls = [];
+const data = items[0].json;
+if (data && data.metadata && data.metadata.links) {
+  for (const link of data.metadata.links) {
+    if (link.href && link.href.includes('youtube.com/channel/')) {
+      urls.push(link.href);
+    }
+  }
+}
+return [{ json: { urls } }];"
+      },
+      "name": "Extract Channel URLs",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [
+        500,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "functionCode": "const ids = $json.urls.map(u => u.split('channel/')[1].split('?')[0]);
+return [{ json: { channelIds: ids } }];"
+      },
+      "name": "Parse Channel IDs",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [
+        750,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "url": "https://www.googleapis.com/youtube/v3/channels",
+        "options": {
+          "method": "GET",
+          "qs": {
+            "part": "snippet,statistics",
+            "id": "={{ $json.channelIds.join(',') }}",
+            "key": "{{ $env.YT_API_KEY }}"
+          },
+          "json": false,
+          "headerParametersUi": {}
+        }
+      },
+      "name": "YouTube Enrich",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 1,
+      "position": [
+        1000,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "functionCode": "const items = $json.items || [];
+const rows = items.map(item => [
+  item.snippet.title,
+  `https://www.youtube.com/channel/${item.id}`,
+  item.statistics.subscriberCount,
+  item.statistics.viewCount
+]);
+return [{ json: { rows } }];"
+      },
+      "name": "Format Rows",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [
+        1250,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "range": "Sheet1!A2",
+        "valueInputMode": "USER_ENTERED",
+        "options": {
+          "values": "={{ $json.rows }}"
+        },
+        "spreadsheetId": "{{ $env.GOOGLE_SHEET_ID }}"
+      },
+      "name": "Write to Sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 1,
+      "position": [
+        1500,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Firecrawl Search": {
+      "main": [
+        [
+          {
+            "node": "Extract Channel URLs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Channel URLs": {
+      "main": [
+        [
+          {
+            "node": "Parse Channel IDs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse Channel IDs": {
+      "main": [
+        [
+          {
+            "node": "YouTube Enrich",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "YouTube Enrich": {
+      "main": [
+        [
+          {
+            "node": "Format Rows",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Rows": {
+      "main": [
+        [
+          {
+            "node": "Write to Sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {},
+  "id": "yt_ai_channels_workflow"
+}
