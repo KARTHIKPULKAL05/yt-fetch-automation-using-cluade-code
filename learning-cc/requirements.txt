@@ -1,0 +1,7 @@
+# Project dependencies for YouTube trend automation
+google-api-python-client
+oauth2client
+python-pptx
+matplotlib
+seaborn
+pandas

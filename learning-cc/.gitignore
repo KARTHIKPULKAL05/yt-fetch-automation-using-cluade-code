@@ -1,2 +1,6 @@
-node_modules/
-**/node_modules/
+# Exclude temporary and credential files
+.tmp/
+token.json
+credentials.json
+__pycache__/
+*.pyc
